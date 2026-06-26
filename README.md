@@ -21,4 +21,4 @@ Here are some ideas to get you started:
 
 🔭 I’m currently working on HockeyHome: Gamified stickhandling trainer app for ice hockey players.
 
-📫 How to reach me: Shoot me a DM on Instagram/LinkedIn!
+📫 Send me a DM on Instagram/LinkedIn!
