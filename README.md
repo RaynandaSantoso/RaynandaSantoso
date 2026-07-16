@@ -17,8 +17,6 @@ Here are some ideas to get you started:
 
 🌱 I’m currently learning about Bitcoin and Cryptography
 
-👯 I’m looking to collaborate on Innovative projects!
+👯 I’m looking to collaborate on Impactful projects!
 
 🔭 I’m currently working on HockeyHome: Gamified stickhandling trainer app for ice hockey players.
-
-📫 Send me a DM on Instagram/LinkedIn!
