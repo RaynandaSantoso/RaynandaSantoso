@@ -15,8 +15,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-🌱 I’m currently learning about Bitcoin and Cryptography
+🌱 I’m currently learning about **AI and Machine Learning**!
 
 👯 I’m looking to collaborate on Impactful projects!
 
-🔭 I’m currently working on HockeyHome: Gamified stickhandling trainer app for ice hockey players.
+🏒 I’m currently working on **HockeyHome**: Gamified stickhandling trainer app for ice hockey players.
